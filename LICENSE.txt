@@ -1,0 +1,70 @@
+PeptidTagebuch – Nutzungsbedingungen für ausschließlich privaten Gebrauch
+Individueller Lizenzentwurf, Version 1.0
+Herausgeber: GitHub-Projektkonto Zebra-zd421
+
+1. Geltungsbereich
+
+Diese Bedingungen betreffen die projektspezifischen Bestandteile von
+PeptidTagebuch, insbesondere die App und den gegebenenfalls bereitgestellten
+Quellcode, soweit die dafür erforderlichen Rechte beim Herausgeber liegen.
+Für Bestandteile Dritter gelten ausschließlich deren jeweilige Lizenzen
+(siehe Abschnitt 5).
+
+2. Erlaubte private Nutzung
+
+Natürliche Personen dürfen die App unentgeltlich auf ihren eigenen Geräten
+installieren und ausschließlich für ihre persönlichen, privaten,
+nichtberuflichen und nichtgeschäftlichen Zwecke verwenden. Eigene
+Sicherungskopien sind erlaubt.
+
+Soweit Quellcode bereitgestellt wird, darf dieser für die eigene private
+Nutzung eingesehen, untersucht, kompiliert und angepasst werden.
+Auch eigene Anpassungen dürfen nur für diese privaten Zwecke genutzt werden.
+
+3. Nicht gestattete Nutzung
+
+Es wird keine Erlaubnis zur beruflichen, betrieblichen, geschäftlichen,
+kommerziellen oder institutionellen Nutzung eingeräumt. Dies gilt auch dann,
+wenn für die Nutzung selbst kein Entgelt verlangt wird. Insbesondere erfasst
+dies den Einsatz durch oder für Unternehmen, Selbstständige, Arztpraxen,
+Kliniken und andere Organisationen sowie die Nutzung für Kunden oder Patienten
+im Rahmen einer beruflichen oder geschäftlichen Tätigkeit.
+
+Nicht gestattet sind insbesondere Verkauf, Vermietung, Unterlizenzierung,
+werbefinanzierte Verwertung, kostenpflichtige Angebote sowie die Einbindung
+der projektspezifischen Bestandteile in Produkte oder Dienstleistungen für
+andere als die in Abschnitt 2 erlaubten privaten Zwecke.
+
+4. Weitergabe und Veröffentlichung
+
+Eine allgemeine Erlaubnis zur Weiterverbreitung oder erneuten Veröffentlichung
+der projektspezifischen App, ihres Quellcodes oder veränderter Fassungen wird
+nicht erteilt. Ein Link zur offiziellen Projekt- oder Downloadseite darf
+weitergegeben werden.
+
+Soweit durch die Nutzungsbedingungen von GitHub Rechte zum Ansehen oder
+Forken eines dort öffentlich bereitgestellten Repositorys eingeräumt werden,
+bleiben diese unberührt. Daraus ergibt sich keine weitergehende Erlaubnis
+zur beruflichen, geschäftlichen oder kommerziellen Nutzung.
+
+5. Fremdkomponenten und bestehende Rechte
+
+Enthaltene Bibliotheken, Protokollimplementierungen und andere Bestandteile
+Dritter unterliegen weiterhin ihren eigenen Lizenzen. Diese Bedingungen
+schränken Rechte aus solchen Lizenzen nicht ein und ersetzen sie nicht.
+Entsprechende Lizenz- und Urheberrechtshinweise müssen erhalten bleiben.
+Mitgelieferte Hinweise befinden sich unter anderem in
+app/src/main/assets/licenses/ und gegebenenfalls in den Metadaten der App.
+
+Zwingende gesetzliche Befugnisse und bereits anderweitig wirksam eingeräumte
+Rechte bleiben unberührt. Diese Bedingungen beanspruchen keine Rechte an
+fremden Bestandteilen oder an den persönlichen Daten der App-Nutzer.
+
+6. Andere Nutzungen
+
+Für Nutzungen, die über die ausdrücklich erteilten Erlaubnisse hinausgehen,
+ist eine gesonderte Erlaubnis der jeweils berechtigten Rechteinhaber nötig.
+Eine Veröffentlichung auf GitHub allein stellt keine solche Erlaubnis dar.
+
+Diese Bedingungen sind keine standardisierte Open-Source-Lizenz.
+Der Text ist ein individueller Entwurf und wurde nicht anwaltlich geprüft.
